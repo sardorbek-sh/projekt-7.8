@@ -1,0 +1,10 @@
+
+
+const buttons = document.querySelectorAll("button")
+buttons.forEach(btn =>{
+    btn.addEventListener("click",()=>{
+        document.body.style.backgroundColor = getComputedStyle(btn).backgroundColor;
+
+    } );
+})
+
